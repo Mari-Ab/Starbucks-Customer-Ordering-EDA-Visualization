@@ -21,9 +21,9 @@ This notebook explores how customers interact with Starbucks ordering channels o
 
 ```text
 ├── README.md                                 # Project documentation
+├── requirements.txt                          # Python dependencies
 └── starbucks-customer-ordering-eda.ipynb     # Jupyter Notebook for data cleaning, EDA, and visualizations
 ```
-
 ---
 
 ## 🛠️ Technologies & Libraries
@@ -34,6 +34,22 @@ This notebook explores how customers interact with Starbucks ordering channels o
 
 ---
 
+## 📈 Key Visualizations
+
+### 1. Average Satisfaction by Order Channel (2024–2025)
+
+![image](https://www.kaggleusercontent.com/kf/374462795/eyJhbGciOiJkaXIiLCJlbmMiOiJBMTI4Q0JDLUhTMjU2In0..39fSN1VXJ_MSQlE_Ws2oAQ.9aOytf1r0V4aqw6wXUNqAWyRCFTSf4eluCFzc5L5LMgOjkoohC-ogio40HNuNC-lWVJXRTFW03qmSd4JsLrOJG_Hxgm5TArjUeithrZvn4Us89C7EHggYj5qaoMxk0_jR3xmovAbal5JctshapF76JSSStGKsduDrCD-8LKKxuIfoRO2Y12hCMmnSZOuKrR6vpzOChWjQCHcs1cGlCCs9QGZ0bpYn5IbhPPop9jLCLfkm8oTwldEQcXhDZeoxvbTrVgu0_cTkpZ5Cu7Wh3hn4MaySVMAVKmAB9HmG3spq3BZmigyywrI51rT49rDXyq56k2smlsmGWObVExrq2C6rGrQakgtFVbyD_gNl694IDVumHfVd7mKGH-Htkueqow1zZupRG0_gBAQxrs6ZwQw_8tN9j7y4uoer-wi7TdUUfiRvUJURgnyKF29Mh3VxcMpq1ru5wxK5aMY_J2WdXDrHNrfhgPCLq6_U1puvx_PANrHuSToy9CmF8o3bX0sI8E_qmr-ck7siAqSz3dxoJAC4FWro4l7NxXr1PJ6eRlAClgpCNSqFqeBbUZrLGzRb0s9vxdRWo7NInLAAyMlRSeOJ_zBjT-ePjnMzGv8etXhLVZliyvlaq08qIJ-NcYQ_45H-LXGfKzYgYYDFc8vAWziQA.Y6Ln7QVWsJKM7aeF_UlvZw/__results___files/__results___89_0.png)
+
+### 2. Peak Ordering Hours 
+
+![image](https://www.kaggleusercontent.com/kf/374462795/eyJhbGciOiJkaXIiLCJlbmMiOiJBMTI4Q0JDLUhTMjU2In0..39fSN1VXJ_MSQlE_Ws2oAQ.9aOytf1r0V4aqw6wXUNqAWyRCFTSf4eluCFzc5L5LMgOjkoohC-ogio40HNuNC-lWVJXRTFW03qmSd4JsLrOJG_Hxgm5TArjUeithrZvn4Us89C7EHggYj5qaoMxk0_jR3xmovAbal5JctshapF76JSSStGKsduDrCD-8LKKxuIfoRO2Y12hCMmnSZOuKrR6vpzOChWjQCHcs1cGlCCs9QGZ0bpYn5IbhPPop9jLCLfkm8oTwldEQcXhDZeoxvbTrVgu0_cTkpZ5Cu7Wh3hn4MaySVMAVKmAB9HmG3spq3BZmigyywrI51rT49rDXyq56k2smlsmGWObVExrq2C6rGrQakgtFVbyD_gNl694IDVumHfVd7mKGH-Htkueqow1zZupRG0_gBAQxrs6ZwQw_8tN9j7y4uoer-wi7TdUUfiRvUJURgnyKF29Mh3VxcMpq1ru5wxK5aMY_J2WdXDrHNrfhgPCLq6_U1puvx_PANrHuSToy9CmF8o3bX0sI8E_qmr-ck7siAqSz3dxoJAC4FWro4l7NxXr1PJ6eRlAClgpCNSqFqeBbUZrLGzRb0s9vxdRWo7NInLAAyMlRSeOJ_zBjT-ePjnMzGv8etXhLVZliyvlaq08qIJ-NcYQ_45H-LXGfKzYgYYDFc8vAWziQA.Y6Ln7QVWsJKM7aeF_UlvZw/__results___files/__results___42_0.png)
+
+### 3. The Digital Venti Effect: High-Spend Rate & Customizations by Channel
+![image](https://www.kaggleusercontent.com/kf/374462795/eyJhbGciOiJkaXIiLCJlbmMiOiJBMTI4Q0JDLUhTMjU2In0..39fSN1VXJ_MSQlE_Ws2oAQ.9aOytf1r0V4aqw6wXUNqAWyRCFTSf4eluCFzc5L5LMgOjkoohC-ogio40HNuNC-lWVJXRTFW03qmSd4JsLrOJG_Hxgm5TArjUeithrZvn4Us89C7EHggYj5qaoMxk0_jR3xmovAbal5JctshapF76JSSStGKsduDrCD-8LKKxuIfoRO2Y12hCMmnSZOuKrR6vpzOChWjQCHcs1cGlCCs9QGZ0bpYn5IbhPPop9jLCLfkm8oTwldEQcXhDZeoxvbTrVgu0_cTkpZ5Cu7Wh3hn4MaySVMAVKmAB9HmG3spq3BZmigyywrI51rT49rDXyq56k2smlsmGWObVExrq2C6rGrQakgtFVbyD_gNl694IDVumHfVd7mKGH-Htkueqow1zZupRG0_gBAQxrs6ZwQw_8tN9j7y4uoer-wi7TdUUfiRvUJURgnyKF29Mh3VxcMpq1ru5wxK5aMY_J2WdXDrHNrfhgPCLq6_U1puvx_PANrHuSToy9CmF8o3bX0sI8E_qmr-ck7siAqSz3dxoJAC4FWro4l7NxXr1PJ6eRlAClgpCNSqFqeBbUZrLGzRb0s9vxdRWo7NInLAAyMlRSeOJ_zBjT-ePjnMzGv8etXhLVZliyvlaq08qIJ-NcYQ_45H-LXGfKzYgYYDFc8vAWziQA.Y6Ln7QVWsJKM7aeF_UlvZw/__results___files/__results___34_0.png)
+
+### 4. Store Performance by Location Type: Urban vs. Suburban vs. Rural
+![image](https://www.kaggleusercontent.com/kf/374462795/eyJhbGciOiJkaXIiLCJlbmMiOiJBMTI4Q0JDLUhTMjU2In0..39fSN1VXJ_MSQlE_Ws2oAQ.9aOytf1r0V4aqw6wXUNqAWyRCFTSf4eluCFzc5L5LMgOjkoohC-ogio40HNuNC-lWVJXRTFW03qmSd4JsLrOJG_Hxgm5TArjUeithrZvn4Us89C7EHggYj5qaoMxk0_jR3xmovAbal5JctshapF76JSSStGKsduDrCD-8LKKxuIfoRO2Y12hCMmnSZOuKrR6vpzOChWjQCHcs1cGlCCs9QGZ0bpYn5IbhPPop9jLCLfkm8oTwldEQcXhDZeoxvbTrVgu0_cTkpZ5Cu7Wh3hn4MaySVMAVKmAB9HmG3spq3BZmigyywrI51rT49rDXyq56k2smlsmGWObVExrq2C6rGrQakgtFVbyD_gNl694IDVumHfVd7mKGH-Htkueqow1zZupRG0_gBAQxrs6ZwQw_8tN9j7y4uoer-wi7TdUUfiRvUJURgnyKF29Mh3VxcMpq1ru5wxK5aMY_J2WdXDrHNrfhgPCLq6_U1puvx_PANrHuSToy9CmF8o3bX0sI8E_qmr-ck7siAqSz3dxoJAC4FWro4l7NxXr1PJ6eRlAClgpCNSqFqeBbUZrLGzRb0s9vxdRWo7NInLAAyMlRSeOJ_zBjT-ePjnMzGv8etXhLVZliyvlaq08qIJ-NcYQ_45H-LXGfKzYgYYDFc8vAWziQA.Y6Ln7QVWsJKM7aeF_UlvZw/__results___files/__results___70_0.png)
+---
 ## 📊 Workflow Highlights
 
 1. **Data Cleaning & Feature Engineering:** Parsing timestamps, handling edge cases, and deriving time-based, channel, and order features.
